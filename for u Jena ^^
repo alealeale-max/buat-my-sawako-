@@ -1,1 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>For Jena 🌙</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ffd6e8,#cce8ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+.card{
+
+    width:85%;
+    max-width:450px;
+
+    background:rgba(255,255,255,0.8);
+
+    padding:35px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 0 40px rgba(255,120,170,.5);
+
+    animation:muncul 1.5s;
+
+}
+
+
+h1{
+
+    color:#ff5c99;
+
+    font-size:38px;
+
+}
+
+
+.sub{
+
+    margin-top:15px;
+
+    color:#ff7aaa;
+
+    font-size:18px;
+
+    overflow:hidden;
+
+    white-space:nowrap;
+
+    animation:ketik 4s steps(40);
+
+}
+
+
+p{
+
+    margin-top:20px;
+
+    color:#555;
+
+    font-size:16px;
+
+    line-height:1.7;
+
+}
+
+
+button{
+
+    margin-top:25px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#ff6fae;
+
+    color:white;
+
+    font-size:17px;
+
+}
+
+
+.heart{
+
+    position:absolute;
+
+    color:#ff70ad;
+
+    animation:jatuh 5s linear infinite;
+
+}
+
+
+@keyframes jatuh{
+
+    from{
+        transform:translateY(-50px);
+    }
+
+    to{
+        transform:translateY(110vh);
+    }
+
+}
+
+
+@keyframes muncul{
+
+    from{
+        opacity:0;
+        transform:scale(.5);
+    }
+
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+
+}
+
+
+@keyframes ketik{
+
+    from{
+        width:0;
+    }
+
+    to{
+        width:100%;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+
+<h1>For Jena 🌙</h1>
+
+
+<div class="sub">
+For the best part of my days 🤍
+</div>
+
+
+<p>
+
+Hai Jena 🌸
+
+<br><br>
+
+Sometimes someone comes into your life
+and makes simple moments feel special.
+
+<br><br>
+
+I'm grateful for every conversation,
+every laugh, and every little memory.
+
+<br><br>
+
+You are someone who brings happiness
+to ordinary days.
+
+<br><br>
+
+I hope you always smile,
+always find your happiness,
+and never forget how special you are.
+
+<br><br>
+
+Thank you for being a beautiful part
+of my story, Jena 🤍
+
+</p>
+
+
+<button onclick="pesan()">
+Open My Heart 💗
+</button>
+
+
+</div>
+
+
+
+<script>
+
+
+function pesan(){
+
+document.querySelector("button").innerHTML=
+"Always be happy, Jena 🌸";
+
+}
+
+
+
+setInterval(()=>{
+
+
+let hati=document.createElement("div");
+
+
+hati.className="heart";
+
+
+hati.innerHTML="❤";
+
+
+hati.style.left=Math.random()*100+"%";
+
+
+hati.style.fontSize=(15+Math.random()*25)+"px";
+
+
+document.body.appendChild(hati);
+
+
+
+setTimeout(()=>{
+
+hati.remove();
+
+},5000);
+
+
+
+},300);
+
+
+</script>
+
+
+</body>
+</html>
